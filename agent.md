@@ -21,10 +21,8 @@ permission rules are still open for review.
 
 | Reviewer | Question to resolve |
 | --- | --- |
-| Ru | Can the worker locate the input and identify the requested analysis? |
-| Viraj | Can Studio display the job and explain validation errors to the user? |
-| Alex | Can independent tests reproduce acceptance and rejection and check permissions? |
+| Rudrarajsinh Rana (Rudrarajsinh-Rana) | Can the worker locate the input and identify the requested analysis, and can independent tests reproduce acceptance and rejection and check permissions? |
 
 Akshay records decisions and unresolved questions with the draft. Track
-agreement in [TODO.md](TODO.md). All four maintainers must validate the same
+agreement in [TODO.md](TODO.md). Both maintainers must validate the same
 revision before integration.

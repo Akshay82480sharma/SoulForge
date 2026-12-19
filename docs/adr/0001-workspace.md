@@ -13,14 +13,14 @@ A crash may leave a partial root. Inspect it before choosing a fresh path.
 
 ## Day 1 handover
 
-Alex can reproduce the README build and contributor checks. Verify that a second
+Rudrarajsinh Rana (Rudrarajsinh-Rana) can reproduce the README build and contributor checks. Verify that a second
 init fails without changing any existing project file. The CLI tests cover
 help, the default layout, repeat initialization, custom paths with spaces,
 existing files and missing parents. Remote branch checks are pending.
 
 The tests create their own temporary files. No external fixtures are required.
 
-Day 2 begins with draft job contracts and a shared sample for Ru, Viraj and Alex.
+Day 2 begins with draft job contracts and a shared sample for Rudrarajsinh.
 No manifest version or permission model has been approved. The foundation gate
 requires all four maintainers to validate the same manifest, a clean checkout
 build and working branch checks.
