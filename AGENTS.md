@@ -23,7 +23,7 @@ Follow [SECURITY.md](SECURITY.md). Keep credentials, private fixtures, local
 workspaces and build outputs out of commits. Never run imported or generated
 programs on the host. Use synthetic data for contract examples.
 
-Label proposed schemas and permissions as drafts until all four maintainers
+Label proposed schemas and permissions as drafts until both maintainers
 agree. Document architectural decisions in `docs/adr` and record the source
 and usage rights of any added fixture.
 

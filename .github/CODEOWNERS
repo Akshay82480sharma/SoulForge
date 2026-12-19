@@ -1,7 +1,8 @@
-/crates/ @Akshay82480sharma @Million-Alex-Swain
-/Cargo.toml @Akshay82480sharma @Million-Alex-Swain
-/Cargo.lock @Akshay82480sharma @Million-Alex-Swain
-/intelligence/ @Ru-2008 @Akshay82480sharma
-/studio/ @Viraj14-tech @Akshay82480sharma
-/verification/ @Million-Alex-Swain @Akshay82480sharma
-/schemas/ @Akshay82480sharma @Ru-2008 @Viraj14-tech @Million-Alex-Swain
+/crates/ @Akshay82480sharma
+/Cargo.toml @Akshay82480sharma
+/Cargo.lock @Akshay82480sharma
+/intelligence/ @Rudrarajsinh-Rana
+# Studio is deferred until V0.1 passes
+/studio/ @Akshay82480sharma
+/verification/ @Rudrarajsinh-Rana
+/schemas/ @Akshay82480sharma
